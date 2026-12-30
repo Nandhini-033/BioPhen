@@ -1,0 +1,19 @@
+# data and outputs are not part of the repository
+data/*
+!data/README.md
+outputs/
+results/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.xlsx
+KEY_do_not_send.csv
+__pycache__/
+.ipynb_checkpoints/

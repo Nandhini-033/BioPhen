@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "BioPhen: phenotype-guided sequence-level quality control for generative augmentation"
+authors:
+  - family-names: "E"
+    given-names: "Nandhini"
+  - family-names: "G"
+    given-names: "Vadivu"
+license: MIT
+preferred-citation:
+  type: article
+  title: "BioPhen: Phenotype-Guided Sequence-Level Quality Control for Generative Augmentation of Longitudinal Banana-Ripening Images"
+  authors:
+    - family-names: "E"
+      given-names: "Nandhini"
+    - family-names: "G"
+      given-names: "Vadivu"
+  journal: "Cogent Food & Agriculture"
+  year: 2027
+  # doi: "add the article DOI here on publication"
