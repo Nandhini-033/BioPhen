@@ -1,0 +1,14 @@
+# Python 3.10 recommended (the original runs used Python 3.10.20)
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+Pillow
+pillow-heif
+openpyxl
+torchmetrics[image]
+torch-fidelity
+imagehash>=4.3
